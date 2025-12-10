@@ -45,9 +45,6 @@ console.log(num)
 const fullname="xyz";
 console.log(fullname);
 
-{
-    const
-}
 
 //how you declare a variable
 //var
