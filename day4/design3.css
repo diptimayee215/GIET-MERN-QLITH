@@ -1,0 +1,60 @@
+p{
+}
+p::first-letter{
+background-color: blue;
+}
+p::first-line{
+    background-color: burlywood;
+
+}
+p::selection{
+    background-color: brown;
+}
+p::after{
+    content: after the text;
+}
+
+p::before{
+    content: before the text;
+}
+div{
+    width: 200px;
+    background-color: chocolate;
+    /*pading-top: 20px;
+    pading-right: 30px;
+    pading-bottom: 40px;
+    pading-left: 20px;*/
+    padding: 20px 30px 40px 20px ;
+   /* margin-top: 30px;
+    margin-right: 20px;
+    margin-bottom: 30px;
+    margin-left: 50px; */
+    margin: 20px 30px ;
+
+
+
+    height: 300px;
+    border: 2px dolid black;
+    background-image: url("https://img.freepik.com/free-photo/closeup-scarlet-macaw-from-side-view-scarlet-macaw-closeup-head_488145-3540.jpg?semt=ais_hybrid&w=740&q=80");
+    background-position: center;
+    background-size: cover;
+}
+div{
+    background-size: cover;
+}
+#block-else{
+    background-color: blueviolet;
+    display: inline;
+}
+
+span{
+    background-color: aqua;
+    display: block;
+    width: ;
+}
+h1{
+    background-color: darkgoldenrod;
+    display: inline-block;
+    display: none;
+    visibility: hidden;
+}
